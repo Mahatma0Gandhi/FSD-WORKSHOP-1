@@ -1,0 +1,22 @@
+# Experiment 10: Version Control and GitHub Submission Commands
+
+# 1. Configure Git (run once per machine)
+git config --global user.name "Your Name"
+git config --global user.email "your-email@example.com"
+
+# 2. Initialize local repository in the root folder
+git init
+git branch -M main
+
+# 3. Stage and commit files
+git status
+git add .
+git commit -m "Experiment 10: Version control and GitHub submission"
+
+# 4. Link remote GitHub repository and push
+git remote add origin https://github.com/<USERNAME>/FSD-Workshop-I-Experiments.git
+git push -u origin main
+
+# 5. Verify on GitHub:
+# - README.md, .gitignore, package.json, and source files are visible
+# - .env and node_modules/ are NOT uploaded
